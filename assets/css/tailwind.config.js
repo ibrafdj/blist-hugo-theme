@@ -21,10 +21,28 @@ module.exports = {
           css: [
             {
               "code::before": {
-                content: '""',
+                content: 'none',
               },
               "code::after": {
-                content: '""',
+                content: 'none',
+              },
+              "blockquote::before": {
+                content: 'none',
+              },
+              "blockquote::after": {
+                content: 'none',
+              },
+              "blockquote p:first-of-type::before": {
+                content: 'none',
+              },
+              "blockquote p:last-of-type::after": {
+                content: 'none',
+              },
+              strong: {
+                color: theme("colors.gray.900"),
+              },
+              "thead th": {
+                color: theme("colors.gray.900"),
               },
             },
           ],
@@ -77,17 +95,31 @@ module.exports = {
                 color: theme("colors.white"),
               },
               "code::before": {
-                content: '""',
+                content: 'none',
               },
               "code::after": {
-                content: '""',
+                content: 'none',
+              },
+              "blockquote::before": {
+                content: 'none',
+              },
+              "blockquote::after": {
+                content: 'none',
+              },
+              "blockquote p:first-of-type::before": {
+                content: 'none',
+              },
+              "blockquote p:last-of-type::after": {
+                content: 'none',
               },
               pre: {
                 color: theme("colors.gray.200"),
                 backgroundColor: theme("colors.gray.800"),
               },
-              thead: {
+              "thead th": {
                 color: theme("colors.white"),
+              },
+              thead: {
                 borderBottomColor: theme("colors.gray.400"),
               },
               "tbody tr": {
